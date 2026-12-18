@@ -47,7 +47,8 @@ def e(s): return html.escape(s, quote=True)
 def eco_block():
     if not ECO_ITEMS:
         return ""
-    out = [f'  <h2 style="margin-top:34px">{BOOK2} <span class="count">{len(ECO_ITEMS)} عناصر</span></h2>',
+    lbl = "عنصر واحد" if len(ECO_ITEMS) == 1 else f"{len(ECO_ITEMS)} عناصر"
+    out = [f'  <h2 style="margin-top:34px">{BOOK2} <span class="count">{lbl}</span></h2>',
            '  <p class="lead" style="margin:-6px 0 14px">الجزء الأول من نفس الكتاب (اقتصاد) — د. أ.م. فاطمة نسيم عبد الفتاح و د. ياسمين الخضري. الفصل الأول (اقتصاد المعرفة/الرقمي) ملغي عند محاسب.</p>',
            '  <div class="shelf">']
     for n, it in enumerate(ECO_ITEMS, 1):
