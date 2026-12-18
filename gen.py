@@ -2,9 +2,9 @@
 # -*- coding: utf-8 -*-
 import json, os, html
 ROOT = os.path.dirname(os.path.abspath(__file__))
-BOOK = "أصول الإدارة"
-SITE = "notebooklm-management"
-LEAD = "كتاب أصول الإدارة 2027 (د. لمياء)، شرح تفصيلي بالمصري لكل فصل في المنهج."
+BOOK = "الحاسب الآلي — جزء الإدارة"
+SITE = "notebooklm-computer"
+LEAD = "كتاب تطبيقات إدارية واقتصادية باستخدام الحاسب الآلي (جزء إدارة الأعمال) — د. أمل جاد، شرح تفصيلي بالمصري لكل فصل في المنهج."
 DATA = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
 ITEMS = DATA["items"]
 
